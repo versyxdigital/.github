@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Versyx Digital</title><desc id="desc">Design and engineering. Independent UK studio, established 2019.</desc>
+<defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1b1b1b" stroke-width=".7"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="338" rx="16" fill="#060606" stroke="#2f2f2f"/>
+<rect x="750" y="18" width="432" height="304" fill="url(#grid)"/>
+<g fill="none" stroke="#2f2f2f" stroke-width="1.5"><path d="M755 66H862V130H1000M755 274H838V218H1000M1000 130H1100V66H1150M1000 218H1100V274H1150"/><path d="M1000 130V218" stroke="#9a9a9a"/></g>
+<g fill="#9a9a9a"><circle cx="862" cy="66" r="3"/><circle cx="838" cy="274" r="3"/><circle cx="1100" cy="66" r="3"/><circle cx="1100" cy="274" r="3"/></g>
+<g transform="translate(944 118) scale(4)" fill="none"><path d="M14 3.5 23 8.6v10.3L14 24 5 18.9V8.6z" stroke="#ececec" stroke-opacity=".45"/><path d="M14 3.5 23 8.6 14 13.7 5 8.6z" fill="#0e0e0e" stroke="#ececec" stroke-width="1.1" stroke-linejoin="round"/><path d="M14 13.7V24" stroke="#ececec"/><circle cx="14" cy="13.7" r="1.4" fill="#ececec"/></g>
+<g font-family="Geist, Arial, sans-serif"><text x="62" y="65" fill="#9a9a9a" font-family="Geist Mono, monospace" font-size="14" letter-spacing="2">STUDIO / UNITED KINGDOM / EST. 2019</text><text x="58" y="165" font-size="76" font-weight="500" letter-spacing="-4" fill="url(#s)">Versyx Digital</text><text x="62" y="218" fill="#bdbdbd" font-size="27">Design and engineering.</text><path d="M62 258H690" stroke="#2f2f2f"/><text x="62" y="294" fill="#ececec" font-family="Geist Mono, monospace" font-size="14" letter-spacing="1">VERSYX.DIGITAL</text></g>
+</svg>
